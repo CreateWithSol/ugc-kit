@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Undetectable AI UGC Leak Kit — @CreateWithSol</title>
+  <meta name="description" content="Free copy-paste prompts, structured JSON templates, 3 physical continuity laws, and the 720p to 1080p local upscale command. Zero paywall. Leaked by @CreateWithSol." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Undetectable AI UGC Leak Kit — Free Prompts & Continuity Rules" />
+  <meta property="og:description" content="Steal the exact copy-paste prompts, JSON schema, 3 physical laws, and 720p -> 1080p local upscale command people charge $200+ to gatekeep." />
+  <meta property="og:image" content="https://createwithsol.github.io/ugc-kit/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@CreateWithSol" />
+  <meta name="twitter:title" content="The Undetectable AI UGC Leak Kit (@CreateWithSol)" />
+  <meta name="twitter:description" content="Free copy-paste prompts, JSON schema, 3 physical laws, and 720p -> 1080p local upscale workflow. Zero paywall." />
+  <meta name="twitter:image" content="https://createwithsol.github.io/ugc-kit/og-cover.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0A09;
+      --surface: #141210;
+      --surface-2: #1B1814;
+      --border: #2B251E;
+      --border-amber: rgba(245, 158, 11, 0.42);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --text: #F4EFE6;
+      --muted: #A8A094;
+      --good: #34D399;
+      --bad: #F87171;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 70% 40% at 50% -10%, rgba(245, 158, 11, 0.14), transparent 70%),
+        linear-gradient(to right, rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 56px 56px, 56px 56px;
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--amber); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(11, 10, 9, 0.82);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--amber);
+      box-shadow: 0 0 12px var(--amber);
+    }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--amber);
+      color: #0B0A09;
+      font-weight: 600;
+      font-size: 0.86rem;
+      padding: 8px 16px;
+      border-radius: 999px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .nav-cta:hover { transform: translateY(-1px); opacity: 0.94; text-decoration: none; }
+
+    /* Main Container */
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 88px;
+    }
+
+    /* Hero */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      border: 1px solid var(--border-amber);
+      color: var(--amber);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.1rem, 5vw, 3.35rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    h1 span { color: var(--amber); }
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+    .amber-rule {
+      width: 84px;
+      height: 3px;
+      background: var(--amber);
+      border-radius: 2px;
+      margin-bottom: 28px;
+    }
+    .jump-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 44px;
+    }
+    .jump-link {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 10px;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .jump-link:hover { border-color: var(--amber); color: var(--amber); text-decoration: none; }
+
+    /* Sections */
+    .section {
+      margin-bottom: 48px;
+      padding: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--amber);
+      color: #0B0A09;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.45rem;
+      letter-spacing: -0.02em;
+    }
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 20px;
+    }
+
+    /* Comparison Grid */
+    .vs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .vs-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .vs-card h3 {
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .vs-card.bad h3 { color: var(--bad); }
+    .vs-card.good h3 { color: var(--good); }
+    .vs-card ul { list-style: none; display: grid; gap: 8px; font-size: 0.92rem; color: var(--muted); }
+    .vs-card li strong { color: var(--text); }
+
+    /* Copyable Code / Prompt Cards */
+    .prompt-box {
+      background: #0D0C0A;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-top: 16px;
+    }
+    .prompt-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+    }
+    .prompt-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--amber);
+      font-weight: 500;
+    }
+    .copy-btn {
+      cursor: pointer;
+      border: 1px solid var(--border-amber);
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: 8px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .copy-btn:hover { background: var(--amber); color: #0B0A09; }
+    .copy-btn.copied { background: var(--good); border-color: var(--good); color: #0B0A09; }
+    pre {
+      padding: 18px;
+      overflow-x: auto;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.84rem;
+      line-height: 1.6;
+      color: #EAE3D7;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    /* Law Cards */
+    .law-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .law-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .law-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.02rem;
+      color: var(--amber);
+      margin-bottom: 8px;
+    }
+    .law-card p { font-size: 0.9rem; color: var(--muted); }
+
+    /* Tool Bar & Footer */
+    .tool-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 24px 28px;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.10), rgba(20, 18, 16, 0.95));
+      border: 1px solid var(--border-amber);
+      border-radius: 18px;
+      margin-bottom: 40px;
+    }
+    .tool-box h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.18rem;
+      margin-bottom: 4px;
+    }
+    .tool-box p { font-size: 0.92rem; color: var(--muted); max-width: 560px; }
+
+    footer {
+      text-align: center;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer .cta-row {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://x.com/CreateWithSol" target="_blank" rel="noopener">
+        <span class="brand-dot"></span>
+        <span>CreateWithSol</span>
+      </a>
+      <a class="nav-cta" href="https://x.com/CreateWithSol" target="_blank" rel="noopener">
+        Follow @CreateWithSol on X →
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="pill">Free Leak Kit · Zero Paywall · Bookmark This</div>
+    <h1>The Undetectable <span>AI UGC</span> Leak Kit</h1>
+    <div class="amber-rule"></div>
+    <p class="hero-sub">
+      Tired of people locking basic AI video prompts behind $200 paywalls. Steal the exact optical rules,
+      structured JSON templates, 3 physical continuity laws, and the local <strong>720p → 1080p</strong> upscale
+      workflow that makes cheap clips look like real iPhone footage.
+    </p>
+
+    <nav class="jump-bar">
+      <a class="jump-link" href="#optics">01 · Ban AI Plastic</a>
+      <a class="jump-link" href="#prompts">02 · Copy-Paste Prompts &amp; JSON</a>
+      <a class="jump-link" href="#physics">03 · 3 Physical Laws</a>
+      <a class="jump-link" href="#clone">04 · Hook Clone &amp; 1080p Upscale</a>
+    </nav>
+
+    <!-- Section 1 -->
+    <section class="section" id="optics">
+      <div class="section-head">
+        <span class="step-badge">01</span>
+        <h2>Ban the "AI Plastic" Trigger Words</h2>
+      </div>
+      <p class="section-desc">
+        Nine times out of ten, it is not the video model making your clips look fake — it is the words in your prompt
+        pushing the generator toward glossy studio stock video instead of an actual iPhone front camera.
+      </p>
+      <div class="vs-grid">
+        <div class="vs-card bad">
+          <h3>Never Write These</h3>
+          <ul>
+            <li><strong>"8K", "photorealistic", "cinematic"</strong> — triggers airbrushed CGI lighting.</li>
+            <li><strong>"Flawless skin" / "studio lighting"</strong> — instant plastic sheen giveaway.</li>
+            <li><strong>"She picks up her phone"</strong> — spawns a phantom second phone on a tripod in frame.</li>
+            <li><strong>Generating native 1080p / 4K on paid APIs</strong> — burns 2x–4x credits per test.</li>
+          </ul>
+        </div>
+        <div class="vs-card good">
+          <h3>Use Real Optics Instead</h3>
+          <ul>
+            <li><strong>"Arm's-length iPhone front-camera vertical video"</strong> + slight handheld sway.</li>
+            <li><strong>"Soft overcast daylight from a side window"</strong> + subtle smartphone sensor grain.</li>
+            <li><strong>"Natural skin pores, light freckles, loose stray hairs"</strong> + zero airbrushing.</li>
+            <li><strong>Always write "the camera"</strong> (never "her phone"), and generate at <strong>720p</strong> then upscale locally.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="section" id="prompts">
+      <div class="section-head">
+        <span class="step-badge">02</span>
+        <h2>Copy-Paste Prompts &amp; Structured JSON</h2>
+      </div>
+      <p class="section-desc">
+        Swap the bracketed details and run at <strong>720p (9:16, 8s)</strong> on Omni 1.2 Flash, Seedance 2.5, or Wan 3.0.
+        Always inspect the starting frame before spending credits animating video.
+      </p>
+
+      <div class="prompt-box">
+        <div class="prompt-bar">
+          <span class="prompt-label">PROMPT 01 · SUNLIT CAFE TALKING HEAD (720p · 9:16 · 8s)</span>
+          <button class="copy-btn" data-copy="p1">Copy Prompt</button>
+        </div>
+        <pre id="p1">Candid arm's-length iPhone front-camera vertical 9:16 video of a strikingly attractive, photogenic 24-year-old woman with effortless natural beauty, warm hazel eyes, tousled sun-kissed brunette waves, light freckles and natural skin pores, wearing a fitted ribbed oatmeal tank top and delicate gold necklace, sitting by a sunlit cafe window in soft afternoon daylight. Zero studio gloss, subtle smartphone sensor grain, softly blurred cozy coffee shop behind her. She holds an iced latte in one hand, leans in slightly with a confident half-smile and natural blinks, takes a tiny pause, and says casually into the phone mic with faint cafe ambiance and zero music: "[INSERT 12-16 WORD CONVERSATIONAL HOOK HERE]" Authentic handheld slight sway, no text overlays, no baked subtitles.</pre>
+      </div>
+
+      <div class="prompt-box">
+        <div class="prompt-bar">
+          <span class="prompt-label">PROMPT 02 · STRUCTURED 6-FIELD JSON SCENE TEMPLATE</span>
+          <button class="copy-btn" data-copy="p2">Copy JSON</button>
+        </div>
+        <pre id="p2">{
+  "aspect_ratio": "9:16",
+  "resolution": "720p",
+  "camera": "arm's-length iPhone front camera, slight handheld sway, natural auto-exposure, subtle sensor grain",
+  "lighting": "soft overcast daylight through a side window, zero studio rim lighting",
+  "subject": "everyday natural person, visible skin pores, loose stray hairs, casual outfit, zero airbrushing",
+  "environment_lock": "sunlit apartment kitchen counter, wooden shelves slightly out of focus behind subject",
+  "physical_anchor": "holds ceramic coffee mug in right hand, sets mug down naturally on the wooden counter at 0:04",
+  "dialogue": "[Under 18 words for an 8s take — include one natural breath pause]",
+  "audio": "raw smartphone microphone, faint natural room tone, zero background music",
+  "negative_constraints": ["no baked text", "no captions", "no glossy studio skin", "no sudden zoom", "no phantom phone"]
+}</pre>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="section" id="physics">
+      <div class="section-head">
+        <span class="step-badge">03</span>
+        <h2>The 3 Physical Continuity Laws</h2>
+      </div>
+      <p class="section-desc">
+        Video models do not understand object permanence unless you write it explicitly. Add these three rules to stop
+        teleporting bottle caps, three-handed glitches, and morphing backgrounds.
+      </p>
+      <div class="law-grid">
+        <div class="law-card">
+          <h3>1. The Put-Down Rule</h3>
+          <p>
+            If your subject removes a lid or holds a mug in Shot 1, state exactly where it goes before the beat ends
+            (e.g., <em>"sets the white cap flat on the counter beside the bottle; it stays there for the rest of the take"</em>).
+          </p>
+        </div>
+        <div class="law-card">
+          <h3>2. Count Hands (Max 2 Objects)</h3>
+          <p>
+            Never prompt three simultaneous actions (holding bottle + squeezing dropper + catching drops). Sequence them
+            one beat at a time: set bottle down → hold dropper → squeeze → return.
+          </p>
+        </div>
+        <div class="law-card">
+          <h3>3. One Camera Move Per Take</h3>
+          <p>
+            Never go propped → handheld → propped inside one clip. Move the camera in one direction per take, and put
+            every new angle in its own clip backed by a <strong>3-Panel Identity Sheet</strong> (Front, 3/4, Profile).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="section" id="clone">
+      <div class="section-head">
+        <span class="step-badge">04</span>
+        <h2>Room-Locked Hook Clone + Local 1080p Upscale</h2>
+      </div>
+      <p class="section-desc">
+        Clone the pacing and gestures of a proven viral hook without copying the original creator's bedroom — then
+        upscale your winning 720p render locally to razor-sharp 1080×1920 in 4 seconds for $0.
+      </p>
+
+      <div class="prompt-box">
+        <div class="prompt-bar">
+          <span class="prompt-label">PROMPT 03 · VIRAL HOOK CHARACTER SWAP (WITH ROOM LOCK)</span>
+          <button class="copy-btn" data-copy="p3">Copy Prompt</button>
+        </div>
+        <pre id="p3">Recreate Video1, replacing ONLY the original person with Image1. Strictly preserve 100% of Image1's face, hair, skin texture, body proportions, and clothing. Match Video1's exact gestures, pacing, head tilts, expressions, camera movement, and timing. ROOM LOCK: keep the clean, bright background environment from Image1 — copy zero background furniture, rings, tattoos, hats, or burned-in captions from Video1. Seamless, unretouched handheld iPhone realism. No other changes.</pre>
+      </div>
+
+      <div class="prompt-box">
+        <div class="prompt-bar">
+          <span class="prompt-label">FFMPEG · CRISP LOCAL 720p → 1080×1920 UPSCALE (LANCZOS + CAS, CRF 17)</span>
+          <button class="copy-btn" data-copy="p4">Copy Command</button>
+        </div>
+        <pre id="p4">ffmpeg -y -i input_720p.mp4 -vf "scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int,cas=strength=0.35" -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -c:a copy -movflags +faststart output_1080p.mp4</pre>
+      </div>
+    </section>
+
+    <!-- Tracked Affiliate Bar -->
+    <div class="tool-box">
+      <div>
+        <h3>Want an All-in-One AI UGC Generator Without Wiring APIs?</h3>
+        <p>
+          If you just want a clean web dashboard to generate realistic talking-head UGC ads fast, MakeUGC is the
+          easiest plug-and-play option to test these exact prompt structures.
+        </p>
+      </div>
+      <a class="nav-cta" href="https://www.makeugc.ai/?ref=soltx" target="_blank" rel="noopener">
+        Try MakeUGC →
+      </a>
+    </div>
+
+    <footer>
+      <p>Built and leaked free by <strong>Sol (@CreateWithSol)</strong>. Bookmark this page — new prompts and workflows get dropped every week.</p>
+      <div class="cta-row">
+        <a class="jump-link" href="https://x.com/CreateWithSol" target="_blank" rel="noopener">Follow @CreateWithSol on X</a>
+        <a class="jump-link" href="https://x.com/CreateWithSol/status/2126397540127932552" target="_blank" rel="noopener">Read the Full X Article</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        if (!el) return;
+        try {
+          await navigator.clipboard.writeText(el.innerText);
+          const orig = btn.innerText;
+          btn.innerText = 'Copied!';
+          btn.classList.add('copied');
+          setTimeout(() => {
+            btn.innerText = orig;
+            btn.classList.remove('copied');
+          }, 1600);
+        } catch {}
+      });
+    });
+  </script>
+</body>
+</html>
