@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Undetectable AI UGC Leak Kit — @CreateWithSol</title>
-  <meta name="description" content="Free copy-paste prompts, structured JSON templates, 3 physical continuity laws, and the 720p to 1080p local upscale command. Zero paywall. Leaked by @CreateWithSol." />
+  <meta name="description" content="Real AI UGC proof frames side-by-side with the exact prompts that generated them, structured JSON templates, 3 physical continuity laws, and the 720p to 1080p local upscale command. Zero paywall. Leaked by @CreateWithSol." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="The Undetectable AI UGC Leak Kit — Free Prompts & Continuity Rules" />
-  <meta property="og:description" content="Steal the exact copy-paste prompts, JSON schema, 3 physical laws, and 720p -> 1080p local upscale command people charge $200+ to gatekeep." />
+  <meta property="og:title" content="The Undetectable AI UGC Leak Kit — Real Outputs + Copy-Paste Prompts" />
+  <meta property="og:description" content="Real outputs right beside the exact prompts that generated them — optical swaps, JSON schema, 3 continuity laws, and local 720p to 1080p upscale." />
   <meta property="og:image" content="https://createwithsol.github.io/ugc-kit/og-cover.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@CreateWithSol" />
   <meta name="twitter:title" content="The Undetectable AI UGC Leak Kit (@CreateWithSol)" />
-  <meta name="twitter:description" content="Free copy-paste prompts, JSON schema, 3 physical laws, and 720p -> 1080p local upscale workflow. Zero paywall." />
+  <meta name="twitter:description" content="Real AI UGC outputs right beside the exact prompts that made them. Zero paywall." />
   <meta name="twitter:image" content="https://createwithsol.github.io/ugc-kit/og-cover.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #0B0A09;
@@ -29,17 +29,15 @@
       --text: #F4EFE6;
       --muted: #A8A094;
       --good: #34D399;
+      --good-soft: rgba(52, 211, 153, 0.12);
       --bad: #F87171;
+      --bad-soft: rgba(248, 113, 113, 0.12);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       background-color: var(--bg);
-      background-image:
-        radial-gradient(ellipse 70% 40% at 50% -10%, rgba(245, 158, 11, 0.14), transparent 70%),
-        linear-gradient(to right, rgba(255,255,255,0.025) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255,255,255,0.025) 1px, transparent 1px);
-      background-size: 100% 100%, 56px 56px, 56px 56px;
+      background-image: radial-gradient(ellipse 75% 38% at 50% -10%, rgba(245, 158, 11, 0.12), transparent 70%);
       color: var(--text);
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
       line-height: 1.65;
@@ -54,11 +52,11 @@
       top: 0;
       z-index: 40;
       backdrop-filter: blur(14px);
-      background: rgba(11, 10, 9, 0.82);
+      background: rgba(11, 10, 9, 0.85);
       border-bottom: 1px solid var(--border);
     }
     .topbar-inner {
-      max-width: 920px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 14px 20px;
       display: flex;
@@ -82,7 +80,7 @@
       height: 10px;
       border-radius: 50%;
       background: var(--amber);
-      box-shadow: 0 0 12px var(--amber);
+      box-shadow: 0 0 10px var(--amber);
     }
     .nav-cta {
       display: inline-flex;
@@ -100,7 +98,7 @@
 
     /* Main Container */
     .wrap {
-      max-width: 920px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 48px 20px 88px;
     }
@@ -130,10 +128,10 @@
     }
     h1 span { color: var(--amber); }
     .hero-sub {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       color: var(--muted);
-      max-width: 680px;
-      margin-bottom: 28px;
+      max-width: 720px;
+      margin-bottom: 24px;
     }
     .amber-rule {
       width: 84px;
@@ -162,7 +160,7 @@
 
     /* Sections */
     .section {
-      margin-bottom: 48px;
+      margin-bottom: 44px;
       padding: 28px;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -172,7 +170,7 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .step-badge {
       display: inline-flex;
@@ -195,7 +193,104 @@
     .section-desc {
       color: var(--muted);
       font-size: 0.96rem;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
+    }
+
+    /* Visual Before/After Proof Grid */
+    .proof-compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+    .proof-tile {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .proof-tile.bad { border-color: rgba(248, 113, 113, 0.35); }
+    .proof-tile.good { border-color: rgba(52, 211, 153, 0.45); }
+    .proof-img-wrap {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: #080706;
+    }
+    .proof-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    .proof-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+    }
+    .proof-tag.bad { background: rgba(24, 12, 12, 0.86); color: var(--bad); border: 1px solid rgba(248, 113, 113, 0.5); }
+    .proof-tag.good { background: rgba(10, 24, 18, 0.86); color: var(--good); border: 1px solid rgba(52, 211, 153, 0.5); }
+    .proof-caption {
+      padding: 14px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .proof-caption strong { color: var(--text); display: block; margin-bottom: 4px; font-size: 0.94rem; }
+
+    /* Side-by-Side Proof + Prompt Showcase */
+    .showcase-row {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 20px;
+      align-items: stretch;
+      margin-top: 20px;
+    }
+    @media (max-width: 760px) {
+      .showcase-row { grid-template-columns: 1fr; }
+    }
+    .phone-proof {
+      background: #080706;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .phone-proof img {
+      width: 100%;
+      aspect-ratio: 9 / 14;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+    .phone-meta {
+      padding: 12px 14px;
+      background: var(--surface-2);
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .phone-meta strong { color: var(--text); font-size: 0.85rem; }
+    .watch-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--amber);
     }
 
     /* Comparison Grid */
@@ -203,7 +298,6 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 16px;
-      margin-bottom: 20px;
     }
     .vs-card {
       background: var(--surface-2);
@@ -212,14 +306,14 @@
       padding: 18px;
     }
     .vs-card h3 {
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       letter-spacing: 0.05em;
       text-transform: uppercase;
       margin-bottom: 10px;
     }
     .vs-card.bad h3 { color: var(--bad); }
     .vs-card.good h3 { color: var(--good); }
-    .vs-card ul { list-style: none; display: grid; gap: 8px; font-size: 0.92rem; color: var(--muted); }
+    .vs-card ul { list-style: none; display: grid; gap: 8px; font-size: 0.9rem; color: var(--muted); }
     .vs-card li strong { color: var(--text); }
 
     /* Copyable Code / Prompt Cards */
@@ -228,8 +322,10 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       overflow: hidden;
-      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
     }
+    .prompt-box.mt { margin-top: 16px; }
     .prompt-bar {
       display: flex;
       align-items: center;
@@ -241,7 +337,7 @@
     }
     .prompt-label {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--amber);
       font-weight: 500;
     }
@@ -256,6 +352,7 @@
       padding: 5px 12px;
       border-radius: 8px;
       transition: background 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
     }
     .copy-btn:hover { background: var(--amber); color: #0B0A09; }
     .copy-btn.copied { background: var(--good); border-color: var(--good); color: #0B0A09; }
@@ -263,11 +360,12 @@
       padding: 18px;
       overflow-x: auto;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.84rem;
-      line-height: 1.6;
+      font-size: 0.83rem;
+      line-height: 1.62;
       color: #EAE3D7;
       white-space: pre-wrap;
       word-break: break-word;
+      flex: 1;
     }
 
     /* Law Cards */
@@ -340,90 +438,152 @@
   </header>
 
   <main class="wrap">
-    <div class="pill">Free Leak Kit · Zero Paywall · Bookmark This</div>
+    <div class="pill">Real Outputs + Exact Prompts · Zero Paywall · Bookmark This</div>
     <h1>The Undetectable <span>AI UGC</span> Leak Kit</h1>
     <div class="amber-rule"></div>
     <p class="hero-sub">
-      Tired of people locking basic AI video prompts behind $200 paywalls. Steal the exact optical rules,
-      structured JSON templates, 3 physical continuity laws, and the local <strong>720p → 1080p</strong> upscale
-      workflow that makes cheap clips look like real iPhone footage.
+      No theory without receipts. Every prompt below sits right next to the <strong>actual AI frame it generated</strong>
+      at 720p (upscaled locally to 1080×1920) — plus the optical fixes, 3 continuity laws, and the copy-paste FFmpeg command.
     </p>
 
     <nav class="jump-bar">
-      <a class="jump-link" href="#optics">01 · Ban AI Plastic</a>
-      <a class="jump-link" href="#prompts">02 · Copy-Paste Prompts &amp; JSON</a>
-      <a class="jump-link" href="#physics">03 · 3 Physical Laws</a>
+      <a class="jump-link" href="#optics">01 · Real Proof: AI Tell vs. Phone Optics</a>
+      <a class="jump-link" href="#prompts">02 · Live Outputs + Copy-Paste Prompts</a>
+      <a class="jump-link" href="#physics">03 · 3 Physical Continuity Laws</a>
       <a class="jump-link" href="#clone">04 · Hook Clone &amp; 1080p Upscale</a>
     </nav>
 
-    <!-- Section 1 -->
+    <!-- Section 1: Visual Proof Comparison -->
     <section class="section" id="optics">
       <div class="section-head">
         <span class="step-badge">01</span>
-        <h2>Ban the "AI Plastic" Trigger Words</h2>
+        <h2>Spot the Difference: Obvious AI vs. Real iPhone Optics</h2>
       </div>
       <p class="section-desc">
-        Nine times out of ten, it is not the video model making your clips look fake — it is the words in your prompt
-        pushing the generator toward glossy studio stock video instead of an actual iPhone front camera.
+        Both frames below are 100% AI-generated on the exact same video model. The only difference is whether the prompt
+        triggers <strong>warm DSLR bokeh</strong> (instant giveaway) or <strong>flat overcast phone-lens optics</strong>.
       </p>
+
+      <div class="proof-compare">
+        <div class="proof-tile bad">
+          <div class="proof-img-wrap">
+            <img src="proof/bad-bokeh.jpg" alt="Obvious AI example with warm golden hour cafe bokeh" loading="lazy" />
+            <span class="proof-tag bad">✕ Obvious AI Tell</span>
+          </div>
+          <div class="proof-caption">
+            <strong>Golden-Hour Café Bokeh + Glossy Skin</strong>
+            Creamy DSLR background blur, warm amber rim glow, and symmetric supermodel freckles immediately scream Midjourney/Flux on a fast scroll.
+          </div>
+        </div>
+
+        <div class="proof-tile good">
+          <div class="proof-img-wrap">
+            <img src="proof/car-matcha.jpg" alt="Undetectable AI UGC frame shot with flat overcast iPhone car optics" loading="lazy" />
+            <span class="proof-tag good">✓ Undetectable Phone Optics</span>
+          </div>
+          <div class="proof-caption">
+            <strong>Flat Overcast Daylight + Deep f/2.2 Phone Focus</strong>
+            Neutral windshield daylight, sharp car cabin background, unretouched pores, loose stray hairs, and casual washed sweatshirt pass as real TikTok footage.
+          </div>
+        </div>
+      </div>
+
       <div class="vs-grid">
         <div class="vs-card bad">
           <h3>Never Write These</h3>
           <ul>
-            <li><strong>"8K", "photorealistic", "cinematic"</strong> — triggers airbrushed CGI lighting.</li>
-            <li><strong>"Flawless skin" / "studio lighting"</strong> — instant plastic sheen giveaway.</li>
-            <li><strong>"She picks up her phone"</strong> — spawns a phantom second phone on a tripod in frame.</li>
-            <li><strong>Generating native 1080p / 4K on paid APIs</strong> — burns 2x–4x credits per test.</li>
+            <li><strong>"Cinematic", "beautiful", "stunning", "8K"</strong> — forces glossy studio lighting and DSLR blur.</li>
+            <li><strong>"Golden hour café bokeh"</strong> — #1 visual giveaway that a clip is AI.</li>
+            <li><strong>"She picks up her phone"</strong> — spawns a phantom second phone in frame.</li>
+            <li><strong>Native 1080p / 4K paid API renders</strong> — burns 2x–4x credits per test.</li>
           </ul>
         </div>
         <div class="vs-card good">
-          <h3>Use Real Optics Instead</h3>
+          <h3>Describe the Camera Instead</h3>
           <ul>
-            <li><strong>"Arm's-length iPhone front-camera vertical video"</strong> + slight handheld sway.</li>
-            <li><strong>"Soft overcast daylight from a side window"</strong> + subtle smartphone sensor grain.</li>
-            <li><strong>"Natural skin pores, light freckles, loose stray hairs"</strong> + zero airbrushing.</li>
-            <li><strong>Always write "the camera"</strong> (never "her phone"), and generate at <strong>720p</strong> then upscale locally.</li>
+            <li><strong>"Arm's-length iPhone front camera (or 0.5x wide-angle)"</strong> + subtle handheld sway.</li>
+            <li><strong>"Flat overcast daylight from a side window"</strong> + deep phone-lens focus.</li>
+            <li><strong>"Visible skin pores, loose hair strands, 3–5 lived-in background objects."</strong></li>
+            <li><strong>Generate at 720p</strong>, keep only takes that pass the 2-second test, upscale locally.</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- Section 2 -->
+    <!-- Section 2: Side-by-Side Proof + Exact Prompts -->
     <section class="section" id="prompts">
       <div class="section-head">
         <span class="step-badge">02</span>
-        <h2>Copy-Paste Prompts &amp; Structured JSON</h2>
+        <h2>Live Outputs + Exact Prompts Side-by-Side</h2>
       </div>
       <p class="section-desc">
-        Swap the bracketed details and run at <strong>720p (9:16, 8s)</strong> on Omni 1.2 Flash, Seedance 2.5, or Wan 3.0.
-        Always inspect the starting frame before spending credits animating video.
+        Here is what each prompt actually produces. Swap the bracketed details, run at <strong>720p (9:16, 8s)</strong>,
+        and inspect the first frame before animating a single second of video.
       </p>
 
-      <div class="prompt-box">
-        <div class="prompt-bar">
-          <span class="prompt-label">PROMPT 01 · SUNLIT CAFE TALKING HEAD (720p · 9:16 · 8s)</span>
-          <button class="copy-btn" data-copy="p1">Copy Prompt</button>
+      <!-- Proof Showcase 1: Car Matcha -->
+      <div class="showcase-row">
+        <div class="phone-proof">
+          <img src="proof/car-matcha.jpg" alt="Actual frame generated by Prompt 01 — Parked Car Overcast Selfie" loading="lazy" />
+          <div class="phone-meta">
+            <strong>Actual Output · Car Matcha Take</strong>
+            <span>720p API → Local 1080×1920 · Raw phone mic</span>
+            <a class="watch-link" href="https://x.com/CreateWithSol/status/2126223673350644093" target="_blank" rel="noopener">
+              Watch live video on X →
+            </a>
+          </div>
         </div>
-        <pre id="p1">Candid arm's-length iPhone front-camera vertical 9:16 video of a strikingly attractive, photogenic 24-year-old woman with effortless natural beauty, warm hazel eyes, tousled sun-kissed brunette waves, light freckles and natural skin pores, wearing a fitted ribbed oatmeal tank top and delicate gold necklace, sitting by a sunlit cafe window in soft afternoon daylight. Zero studio gloss, subtle smartphone sensor grain, softly blurred cozy coffee shop behind her. She holds an iced latte in one hand, leans in slightly with a confident half-smile and natural blinks, takes a tiny pause, and says casually into the phone mic with faint cafe ambiance and zero music: "[INSERT 12-16 WORD CONVERSATIONAL HOOK HERE]" Authentic handheld slight sway, no text overlays, no baked subtitles.</pre>
+
+        <div class="prompt-box">
+          <div class="prompt-bar">
+            <span class="prompt-label">PROMPT 01 · OVERCAST CAR SELFIE (720p · 9:16 · 8s)</span>
+            <button class="copy-btn" data-copy="p1">Copy Prompt</button>
+          </div>
+          <pre id="p1">Candid arm's-length iPhone front-camera vertical 9:16 video of a natural 25-year-old woman with dark brown hair loosely tied back with stray strands around her temples, subtle everyday skin texture, light blemishes and visible pores, zero makeup filter, wearing a washed charcoal crewneck sweatshirt.
+
+She is seated in the driver's seat of a parked compact car on an overcast afternoon. Flat cool natural daylight comes through the windshield and side window — zero studio rim light, deep phone-lens focus showing suburban trees and houses faintly through the windows, slight smartphone sensor grain.
+
+PHYSICAL ANCHOR: She holds a clear plastic iced matcha latte with a straw in her left hand, glancing casually off-camera for half a second before speaking naturally to the lens with subtle hand movement and authentic blinks.
+
+AUDIO: Raw iPhone microphone with quiet parked-car cabin acoustics, zero background music.
+
+DIALOGUE (under 18 words for 8s): "[INSERT YOUR CONVERSATIONAL HOOK WITH ONE NATURAL PAUSE]"
+
+CONSTRAINTS: One continuous handheld take, slight arm micro-shake, no baked text, no subtitles, no sudden zooms.</pre>
+        </div>
       </div>
 
-      <div class="prompt-box">
-        <div class="prompt-bar">
-          <span class="prompt-label">PROMPT 02 · STRUCTURED 6-FIELD JSON SCENE TEMPLATE</span>
-          <button class="copy-btn" data-copy="p2">Copy JSON</button>
+      <!-- Proof Showcase 2: Kitchen Mug + Structured JSON -->
+      <div class="showcase-row">
+        <div class="phone-proof">
+          <img src="proof/kitchen-mug.jpg" alt="Actual frame generated by Prompt 02 — Morning Kitchen Put-Down Rule" loading="lazy" />
+          <div class="phone-meta">
+            <strong>Actual Output · Morning Kitchen Take</strong>
+            <span>Demonstrates Put-Down Continuity Rule · 720p → 1080p</span>
+            <a class="watch-link" href="https://x.com/CreateWithSol/status/2126373780801151014" target="_blank" rel="noopener">
+              Watch live video on X →
+            </a>
+          </div>
         </div>
-        <pre id="p2">{
+
+        <div class="prompt-box">
+          <div class="prompt-bar">
+            <span class="prompt-label">PROMPT 02 · STRUCTURED JSON + PUT-DOWN RULE</span>
+            <button class="copy-btn" data-copy="p2">Copy JSON</button>
+          </div>
+          <pre id="p2">{
   "aspect_ratio": "9:16",
   "resolution": "720p",
-  "camera": "arm's-length iPhone front camera, slight handheld sway, natural auto-exposure, subtle sensor grain",
-  "lighting": "soft overcast daylight through a side window, zero studio rim lighting",
-  "subject": "everyday natural person, visible skin pores, loose stray hairs, casual outfit, zero airbrushing",
-  "environment_lock": "sunlit apartment kitchen counter, wooden shelves slightly out of focus behind subject",
-  "physical_anchor": "holds ceramic coffee mug in right hand, sets mug down naturally on the wooden counter at 0:04",
-  "dialogue": "[Under 18 words for an 8s take — include one natural breath pause]",
-  "audio": "raw smartphone microphone, faint natural room tone, zero background music",
-  "negative_constraints": ["no baked text", "no captions", "no glossy studio skin", "no sudden zoom", "no phantom phone"]
+  "camera": "arm's-length iPhone front camera, slight handheld sway, natural auto-exposure, deep smartphone focus, subtle sensor grain",
+  "lighting": "flat soft overcast morning daylight from a wood-framed kitchen window on the left, zero studio rim lighting",
+  "subject": "natural 27-year-old woman, messy low bun with loose strands, visible skin pores, oversized cream crewneck sweatshirt, zero airbrushing",
+  "environment_lock": "lived-in home kitchen with open wooden shelves, stacked ceramic bowls, cooking utensils, stove hood visible behind her",
+  "physical_anchor": "holds a speckled stoneware coffee mug in left hand while opening the hook, then sets the mug down smoothly out of frame on the counter at 0:04",
+  "dialogue": "[Under 18 words for an 8s take — conversational phrasing with 1 natural breath pause]",
+  "audio": "raw smartphone microphone, natural kitchen room acoustics, zero background music",
+  "negative_constraints": ["no baked text", "no captions", "no glossy studio skin", "no DSLR bokeh", "no sudden zoom", "no phantom phone"]
 }</pre>
+        </div>
       </div>
     </section>
 
@@ -456,7 +616,7 @@
           <h3>3. One Camera Move Per Take</h3>
           <p>
             Never go propped → handheld → propped inside one clip. Move the camera in one direction per take, and put
-            every new angle in its own clip backed by a <strong>3-Panel Identity Sheet</strong> (Front, 3/4, Profile).
+            every new angle in its own clip backed by a <strong>4-View Identity Sheet</strong> (Front, 3/4, Profile, Action).
           </p>
         </div>
       </div>
@@ -469,7 +629,7 @@
         <h2>Room-Locked Hook Clone + Local 1080p Upscale</h2>
       </div>
       <p class="section-desc">
-        Clone the pacing and gestures of a proven viral hook without copying the original creator's bedroom — then
+        Borrow the pacing and gestures of a proven viral hook without copying the original creator's bedroom — then
         upscale your winning 720p render locally to razor-sharp 1080×1920 in 4 seconds for $0.
       </p>
 
@@ -478,10 +638,10 @@
           <span class="prompt-label">PROMPT 03 · VIRAL HOOK CHARACTER SWAP (WITH ROOM LOCK)</span>
           <button class="copy-btn" data-copy="p3">Copy Prompt</button>
         </div>
-        <pre id="p3">Recreate Video1, replacing ONLY the original person with Image1. Strictly preserve 100% of Image1's face, hair, skin texture, body proportions, and clothing. Match Video1's exact gestures, pacing, head tilts, expressions, camera movement, and timing. ROOM LOCK: keep the clean, bright background environment from Image1 — copy zero background furniture, rings, tattoos, hats, or burned-in captions from Video1. Seamless, unretouched handheld iPhone realism. No other changes.</pre>
+        <pre id="p3">Recreate Video1, replacing ONLY the original person with Image1. Strictly preserve 100% of Image1's face, hair, skin texture, body proportions, and clothing. Match Video1's exact gestures, pacing, head tilts, expressions, camera movement, and timing. ROOM LOCK: keep the clean, lived-in background environment from Image1 — copy zero background furniture, rings, tattoos, hats, or burned-in captions from Video1. Seamless, unretouched handheld iPhone realism. No other changes.</pre>
       </div>
 
-      <div class="prompt-box">
+      <div class="prompt-box mt">
         <div class="prompt-bar">
           <span class="prompt-label">FFMPEG · CRISP LOCAL 720p → 1080×1920 UPSCALE (LANCZOS + CAS, CRF 17)</span>
           <button class="copy-btn" data-copy="p4">Copy Command</button>
@@ -505,7 +665,7 @@
     </div>
 
     <footer>
-      <p>Built and leaked free by <strong>Sol (@CreateWithSol)</strong>. Bookmark this page — new prompts and workflows get dropped every week.</p>
+      <p>Built and leaked free by <strong>Sol (@CreateWithSol)</strong>. Bookmark this page — new live outputs, prompts, and workflows get added every week.</p>
       <div class="cta-row">
         <a class="jump-link" href="https://x.com/CreateWithSol" target="_blank" rel="noopener">Follow @CreateWithSol on X</a>
         <a class="jump-link" href="https://x.com/CreateWithSol/status/2126397540127932552" target="_blank" rel="noopener">Read the Full X Article</a>
