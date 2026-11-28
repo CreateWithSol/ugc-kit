@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article #03 · Omni 1.2 Flash vs. Seedance 2.5 vs. Kling at 720p: Same Starting Frame, Same Prompt, Real Cost Breakdown · @CreateWithSol</title>
+  <style>
+    :root {
+      --accent: #7c3aed;
+      --accent2: #db2777;
+      --soft: #f5f3ff;
+      --border: #ddd6fe;
+      --ink: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0 18px 64px;
+      background: linear-gradient(160deg, var(--soft) 0%, #ffffff 42%, #f8fafc 100%);
+      color: var(--ink);
+      font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+    .topbar {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 18px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--accent);
+      background: #ffffff;
+      border: 2px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+    .back-link:hover { background: var(--soft); }
+    .status-pill {
+      background: #f59e0b;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .hero {
+      max-width: 860px;
+      margin: 0 auto 28px;
+      background: linear-gradient(125deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 34px 36px;
+      box-shadow: 0 20px 44px -18px rgba(15, 23, 42, 0.35);
+    }
+    .hero-kicker {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(25px, 3.6vw, 38px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero-meta {
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0.92;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .quote-strip {
+      max-width: 860px;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      border-left: 6px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .quote-strip strong { color: var(--accent); }
+    article {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: 0 14px 36px -20px rgba(15, 23, 42, 0.18);
+    }
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 23px;
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.015em;
+    }
+    h3 { margin: 24px 0 8px; font-size: 18px; font-weight: 700; color: var(--ink); }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 18px; padding-left: 0; list-style: none; }
+    li {
+      position: relative;
+      padding: 10px 14px 10px 36px;
+      margin-bottom: 8px;
+      background: var(--soft);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    li::before {
+      content: "→";
+      position: absolute;
+      left: 13px;
+      top: 10px;
+      color: var(--accent);
+      font-weight: 800;
+    }
+    blockquote {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fffbeb;
+      border-left: 5px solid #f59e0b;
+      border-radius: 10px;
+      color: #78350f;
+      font-style: italic;
+    }
+    .owner-note {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fef2f2;
+      border: 2px solid #fda4af;
+      border-radius: 12px;
+      color: #9f1239;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+    hr { border: 0; border-top: 2px solid #f1f5f9; margin: 28px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .code-box {
+      margin: 20px 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    .code-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .copy-btn {
+      appearance: none;
+      border: 0;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+    pre {
+      margin: 0;
+      padding: 18px 20px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #e2e8f0;
+    }
+    a { color: var(--accent); font-weight: 600; }
+    .bottom-nav {
+      max-width: 860px;
+      margin: 24px auto 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nav-card {
+      text-decoration: none;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 12px 18px;
+      border-radius: 14px;
+    }
+    .nav-card:hover { background: var(--soft); }
+    @media (max-width: 680px) {
+      .hero { padding: 24px 20px; }
+      article { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a class="back-link" href="index.html">&larr; All 5 Draft Articles</a>
+    <span class="status-pill">Draft · Not Posted on X</span>
+  </div>
+  <header class="hero">
+    <div class="hero-kicker">X Article Draft #03 · 720p Model Benchmark</div>
+    <h1>Omni 1.2 Flash vs. Seedance 2.5 vs. Kling at 720p: Same Starting Frame, Same Prompt, Real Cost Breakdown</h1>
+    <div class="hero-meta">
+      <span>@CreateWithSol</span>
+      <span>934 words</span>
+      <span>Gate-validated · Zero em-dashes</span>
+    </div>
+  </header>
+  <div class="quote-strip">
+    <strong>Quote-Tweet Flywheel Pairing:</strong> Quote breaking model-launch or comparison threads -&gt; drop Article #03 link in first self-reply.
+  </div>
+  <article>
+    <p>Every week someone posts a Cherry-Picked 4-second clip claiming a brand-new video model just ended every other tool on the market.</p>
+<p>Half the time they used completely different prompts, different lighting, and different starting frames, or they got paid to run the promo.</p>
+<p>If you actually produce AI UGC videos on a daily budget, hype does not help you. You need to know which model holds a real face, obeys hand physics, sounds natural out of the box, and costs the least per usable take at 720p.</p>
+<p><em>This is the exact controlled benchmark protocol we run so you can test any new video model honestly in under 15 minutes.</em></p>
+<hr />
+<h2>Why Most Model Comparisons Are Useless</h2>
+<p>Before comparing any two video models, three variables have to stay locked. If even one changes, the comparison is worthless:</p>
+<ul><li><strong>Same starting frame:</strong> Generate ONE clean 9:16 still frame first (real daylight, visible skin texture, lived-in room) and feed that exact image file into every model as the start frame.</li></ul>
+<ul><li><strong>Same structured prompt:</strong> Copy and paste the exact same action beats, dialogue length (under 18 words for an 8-second take), audio spec, and negative constraints into each model.</li></ul>
+<ul><li><strong>Same resolution (720p):</strong> Never compare a 1080p render from Model A against a 720p render from Model B. Generate every test at 720p, evaluate motion and lip-sync first, and upscale winning clips locally with FFmpeg.</li></ul>
+<hr />
+<h2>The Exact Benchmark Prompt We Run Across Models</h2>
+<p>Use a test prompt that forces the model to prove three hard things at once: <strong>facial realism, object continuity, and natural vocal pacing.</strong></p>
+<div class="code-box"><div class="code-top"><span>Copy-Paste Block #1</span><button class="copy-btn" data-copy="cb-1">Copy</button></div><pre id="cb-1">Candid arm&#x27;s-length front-camera vertical 9:16 video of the exact person from Image1 in the exact room and clothing shown.
+
+LIGHTING &amp; OPTICS: Flat overcast natural daylight from the side window, deep smartphone focus, subtle sensor grain, zero studio rim light, zero golden-hour bokeh.
+
+ACTION FLOW:
+- 0-2.5s: holds a ceramic coffee mug in her right hand near chest height while glancing briefly off-camera
+- 2.5-4.5s: sets the mug down flat on the wooden counter in front of her; mug stays untouched on the counter for the rest of the clip
+- 4.5-8.0s: looks straight into the lens and speaks naturally with subtle brow movement and relaxed blinks
+
+AUDIO: Raw smartphone microphone, natural quiet room acoustics, zero background music.
+
+DIALOGUE: &quot;Wait, stop changing video models every week until you fix the lighting on frame one.&quot;
+
+CONSTRAINTS: One continuous handheld take, subtle natural micro-shake, no baked text, no subtitles, no sudden zoom, preserve face and room identically.</pre></div>
+<hr />
+<h2>The 5-Point Scorecard (Grade Every Clip Honestly)</h2>
+<p>Instead of judging by &quot;vibes,&quot; score each model&#x27;s 720p output from 1 to 5 on five concrete checks:</p>
+<ul><li><strong>Identity Lock:</strong> Does the person at 0:07 still look 100% like Frame 1 when they turn slightly?</li><li><strong>Lip-Sync &amp; Jaw Physics:</strong> Do plosives (P, B, M, W) land cleanly without rubbery teeth or frozen cheeks?</li><li><strong>Hand &amp; Prop Continuity:</strong> Did the mug stay solid when placed on the counter, with five normal fingers?</li><li><strong>Skin &amp; Lighting Honesty:</strong> Did the model respect flat daylight, or did it inject waxy beauty-filter glow halfway through?</li><li><strong>Cost Per Usable Take:</strong> Not just the price per generation, but the price multiplied by how many retries it took to get one clean clip.</li></ul>
+<hr />
+<h2>Live Benchmark Results (From Verified Media Archive Runs)</h2>
+<div class="owner-note">[OWNER REVIEW NOTE: Before publishing this article on X, generate and visually inspect one fresh controlled 3-model test from the exact same starting frame, log all 3 clips in state.db media_archive, and fill in the exact verified cost, duration, and frame-audit notes below so every single number is 100% ground-truth.]</div>
+<ul><li><strong>Model A (Omni 1.2 Flash, 720p, 8s):</strong> <code>[Insert verified cost from spend_ledger]</code> | Identity: <code>[X/5]</code> | Lip-Sync: <code>[X/5]</code> | Hand Physics: <code>[X/5]</code> | Notes: <code>[Insert exact visual audit finding]</code></li></ul>
+<ul><li><strong>Model B (Seedance 2.5, 720p, 8s):</strong> <code>[Insert verified cost from spend_ledger]</code> | Identity: <code>[X/5]</code> | Lip-Sync: <code>[X/5]</code> | Hand Physics: <code>[X/5]</code> | Notes: <code>[Insert exact visual audit finding]</code></li></ul>
+<ul><li><strong>Model C (Kling, 720p, 8s):</strong> <code>[Insert verified cost from spend_ledger]</code> | Identity: <code>[X/5]</code> | Lip-Sync: <code>[X/5]</code> | Hand Physics: <code>[X/5]</code> | Notes: <code>[Insert exact visual audit finding]</code></li></ul>
+<hr />
+<h2>Why 720p + Local Upscale Beats Native 1080p Testing</h2>
+<p>When you test hooks and models at native 1080p or 4K, you burn through your testing budget before you even know which hook works.</p>
+<p>Generate your test renders at <strong>720p</strong>, discard anything that fails the 5-point scorecard, and upscale only your winners locally to crisp <code>1080x1920</code> for $0:</p>
+<div class="code-box"><div class="code-top"><span>Copy-Paste Block #2</span><button class="copy-btn" data-copy="cb-2">Copy</button></div><pre id="cb-2">ffmpeg -y -i input_720p.mp4 -vf &quot;scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int,cas=strength=0.35&quot; -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -c:a copy -movflags +faststart output_1080p.mp4</pre></div>
+<p><em>Test cheap. Keep only what passes frame-by-frame inspection. Upscale only the winners.</em></p>
+<hr />
+<h2>Grab the Free Copy-Paste Prompt &amp; Benchmark Kit</h2>
+<p>All of our optical prompt templates, structured JSON schemas, and local FFmpeg commands are free with 1-click Copy buttons (no signup wall):</p>
+<ul><li><strong>Free Leak Kit:</strong> <a href="https://createwithsol.github.io/ugc-kit/" target="_blank" rel="noopener noreferrer">https://createwithsol.github.io/ugc-kit/</a></li></ul>
+<p>If you prefer a plug-and-play web dashboard for quick talking-head tests without running local scripts, MakeUGC is an easy place to start (affiliate link: I may earn a small commission at no extra cost to you): <a href="https://www.makeugc.ai/?ref=soltx" target="_blank" rel="noopener noreferrer">https://www.makeugc.ai/?ref=soltx</a></p>
+<p>Follow <strong>@CreateWithSol</strong> for unfiltered side-by-side AI video tests and real prompt leaks.</p>
+  </article>
+  <nav class="bottom-nav">
+    <a class="nav-card" href="02-hands-and-props.html">&larr; Article #02: Physics &amp; Continuity</a>
+    <a class="nav-card nav-right" href="04-continuous-take.html">Article #04: 2 Clips, Find the Cut &rarr;</a>
+  </nav>
+  <script>
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pre = document.getElementById(btn.dataset.copy);
+        if (!pre) return;
+        navigator.clipboard.writeText(pre.innerText).then(() => {
+          const old = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => (btn.textContent = old), 1400);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

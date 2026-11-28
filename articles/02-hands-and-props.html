@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article #02 · Why AI Video Hands, Caps, and Props Break Mid-Shot (And the 3 Continuity Rules That Fix Them) · @CreateWithSol</title>
+  <style>
+    :root {
+      --accent: #2563eb;
+      --accent2: #4f46e5;
+      --soft: #eff6ff;
+      --border: #bfdbfe;
+      --ink: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0 18px 64px;
+      background: linear-gradient(160deg, var(--soft) 0%, #ffffff 42%, #f8fafc 100%);
+      color: var(--ink);
+      font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+    .topbar {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 18px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--accent);
+      background: #ffffff;
+      border: 2px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+    .back-link:hover { background: var(--soft); }
+    .status-pill {
+      background: #f59e0b;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .hero {
+      max-width: 860px;
+      margin: 0 auto 28px;
+      background: linear-gradient(125deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 34px 36px;
+      box-shadow: 0 20px 44px -18px rgba(15, 23, 42, 0.35);
+    }
+    .hero-kicker {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(25px, 3.6vw, 38px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero-meta {
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0.92;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .quote-strip {
+      max-width: 860px;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      border-left: 6px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .quote-strip strong { color: var(--accent); }
+    article {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: 0 14px 36px -20px rgba(15, 23, 42, 0.18);
+    }
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 23px;
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.015em;
+    }
+    h3 { margin: 24px 0 8px; font-size: 18px; font-weight: 700; color: var(--ink); }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 18px; padding-left: 0; list-style: none; }
+    li {
+      position: relative;
+      padding: 10px 14px 10px 36px;
+      margin-bottom: 8px;
+      background: var(--soft);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    li::before {
+      content: "→";
+      position: absolute;
+      left: 13px;
+      top: 10px;
+      color: var(--accent);
+      font-weight: 800;
+    }
+    blockquote {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fffbeb;
+      border-left: 5px solid #f59e0b;
+      border-radius: 10px;
+      color: #78350f;
+      font-style: italic;
+    }
+    .owner-note {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fef2f2;
+      border: 2px solid #fda4af;
+      border-radius: 12px;
+      color: #9f1239;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+    hr { border: 0; border-top: 2px solid #f1f5f9; margin: 28px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .code-box {
+      margin: 20px 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    .code-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .copy-btn {
+      appearance: none;
+      border: 0;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+    pre {
+      margin: 0;
+      padding: 18px 20px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #e2e8f0;
+    }
+    a { color: var(--accent); font-weight: 600; }
+    .bottom-nav {
+      max-width: 860px;
+      margin: 24px auto 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nav-card {
+      text-decoration: none;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 12px 18px;
+      border-radius: 14px;
+    }
+    .nav-card:hover { background: var(--soft); }
+    @media (max-width: 680px) {
+      .hero { padding: 24px 20px; }
+      article { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a class="back-link" href="index.html">&larr; All 5 Draft Articles</a>
+    <span class="status-pill">Draft · Not Posted on X</span>
+  </div>
+  <header class="hero">
+    <div class="hero-kicker">X Article Draft #02 · Physics &amp; Continuity</div>
+    <h1>Why AI Video Hands, Caps, and Props Break Mid-Shot (And the 3 Continuity Rules That Fix Them)</h1>
+    <div class="hero-meta">
+      <span>@CreateWithSol</span>
+      <span>934 words</span>
+      <span>Gate-validated · Zero em-dashes</span>
+    </div>
+  </header>
+  <div class="quote-strip">
+    <strong>Quote-Tweet Flywheel Pairing:</strong> Quote viral glitching-hand or product-demo clips -&gt; drop Article #02 link in first self-reply.
+  </div>
+  <article>
+    <p>Most AI UGC videos look convincing for the first two seconds.</p>
+<p>Then the creator picks up a bottle, twists off a cap, or reaches for a coffee mug, and the whole illusion falls apart. The cap melts into their palm, a third hand appears out of nowhere, or the product logo warps into unreadable gibberish.</p>
+<p>People usually blame the video model and burn credits re-rolling the exact same prompt ten times.</p>
+<p>The real cause is simpler: video models do not track physical object permanence unless you write the physics out beat by beat.</p>
+<p><em>Bookmark this before you burn another credit on morphing hands.</em></p>
+<hr />
+<h2>Why Props Disappear Between Beats</h2>
+<p>When you write <em>&quot;she opens the serum bottle, smiles, and talks about her routine,&quot;</em> you left three huge blanks for the video model to guess:</p>
+<ul><li><strong>Where did the cap go after she twisted it off?</strong> If you do not tell the model where it lands, it either erases the cap mid-air or fuses it into her fingers.</li></ul>
+<ul><li><strong>How many objects are in her hands at once?</strong> Asking a single 8-second take to hold a bottle, unscrew a dropper, squeeze liquid, and gesture toward the lens almost always causes merged fingers.</li></ul>
+<ul><li><strong>Does the camera move while her hands move?</strong> Combining a sudden camera push-in with fine finger motion doubles the chance of warping.</li></ul>
+<p>You can eliminate almost all of these glitches with three strict continuity rules.</p>
+<hr />
+<h2>Rule 1: The Put-Down Rule</h2>
+<p>Whenever a subject holds, opens, or picks up an object in Beat 1, state <strong>explicitly where that object goes</strong> before Beat 2 begins.</p>
+<p>Bad prompt line:</p>
+<blockquote>&quot;She takes a sip of iced coffee and starts talking with both hands.&quot;</blockquote>
+<p>Fixed prompt line:</p>
+<div class="code-box"><div class="code-top"><span>Copy-Paste Block #1</span><button class="copy-btn" data-copy="cb-1">Copy</button></div><pre id="cb-1">ACTION FLOW:
+- 0-2.5s: lifts a clear plastic iced coffee cup from the kitchen counter with her right hand and takes one quick sip
+- 2.5-4.0s: sets the iced coffee cup flat down on the wooden counter to her left; the cup stays resting on the counter untouched for the rest of the take
+- 4.0-8.0s: looks straight into the lens and speaks casually with relaxed, open hand gestures</pre></div>
+<p>Notice the difference. You told the model the exact surface (<em>wooden counter to her left</em>) and explicitly locked the object there (<em>stays resting untouched for the rest of the take</em>).</p>
+<hr />
+<h2>Rule 2: Count Hands (Maximum Two Active Objects)</h2>
+<p>Treat every 8-second video take like a real stage director counting hands.</p>
+<ul><li><strong>Left hand + Right hand = 2 slots max.</strong> If the bottle is in the left hand and the dropper is in the right hand, she cannot also pick up a towel or touch her hair in the same beat.</li></ul>
+<ul><li><strong>Sequence actions one beat at a time:</strong> Set bottle flat on counter -&gt; pick up dropper -&gt; apply one drop -&gt; set dropper down.</li></ul>
+<ul><li><strong>Give idle hands a physical anchor:</strong> An empty floating hand is where models invent extra fingers. Rest the idle hand on a counter edge, steering wheel, hoodie pocket, or knee.</li></ul>
+<p>Here is a clean, copy-paste physical continuity block you can drop into any product demo prompt:</p>
+<div class="code-box"><div class="code-top"><span>Copy-Paste Block #2</span><button class="copy-btn" data-copy="cb-2">Copy</button></div><pre id="cb-2">PHYSICAL CONTINUITY RULES:
+- Subject holds the matte white bottle steadily in her left hand at chest height; right hand rests naturally on the marble counter edge.
+- At 0:03, she sets the bottle upright on the marble counter in front of her so both hands are free.
+- Bottle stays stationary on the counter from 0:03 to 0:08 with zero label drift and zero size change.
+- Natural finger count (five fingers per hand), relaxed grip, zero sudden object swaps.</pre></div>
+<hr />
+<h2>Rule 3: One Camera Move Per Take</h2>
+<p>Video models lose track of hands the moment the camera angle changes mid-clip.</p>
+<ul><li><strong>Never prompt propped -&gt; handheld -&gt; propped inside one generation.</strong> Pick one camera behavior for the entire 8-second clip (either stationary counter prop OR subtle arm&#x27;s-length handheld sway).</li></ul>
+<ul><li><strong>Never write the word &quot;phone&quot; in visual descriptions.</strong> Writing <em>&quot;she holds her phone up&quot;</em> frequently causes models to spawn a second phone or tripod inside the frame. Always write <strong>&quot;the camera&quot;</strong> or <strong>&quot;the lens.&quot;</strong></li></ul>
+<ul><li><strong>Split multi-angle demos into separate takes:</strong> Put the wide talking hook in Clip 1, the tight hands-only product close-up in Clip 2, and the reaction close in Clip 3.</li></ul>
+<hr />
+<h2>The 2-Second Audit Before You Stitch or Post</h2>
+<p>Before any generated clip makes it into an edit, pause and scrub through it at 0.5x speed checking four things:</p>
+<ul><li><strong>Frame 0 to Frame 10:</strong> Do the fingers look clean before motion starts?</li></ul>
+<ul><li><strong>The handoff moment:</strong> Did the cap, cup, or bottle stay solid when set down?</li></ul>
+<ul><li><strong>Label stability:</strong> Did the product shape or print smear when turned slightly?</li></ul>
+<ul><li><strong>Background drift:</strong> Did any wall frame, plant, or counter item silently morph behind her?</li></ul>
+<p>If a clip fails any of those four checks, kill it at 720p before wasting time editing or upscaling it.</p>
+<hr />
+<h2>Grab the Full Copy-Paste Prompt Kit (Free)</h2>
+<p>All of these continuity blocks, camera rules, and structured JSON prompt templates are live on one free page with 1-click Copy buttons (zero signup wall):</p>
+<ul><li><strong>Free Leak Kit:</strong> <a href="https://createwithsol.github.io/ugc-kit/" target="_blank" rel="noopener noreferrer">https://createwithsol.github.io/ugc-kit/</a></li></ul>
+<p>If you want a fast web interface to test talking-head prompts without wiring local API scripts, MakeUGC is a clean starting point (affiliate link: I may earn a small commission at no extra cost to you): <a href="https://www.makeugc.ai/?ref=soltx" target="_blank" rel="noopener noreferrer">https://www.makeugc.ai/?ref=soltx</a></p>
+<p>Follow <strong>@CreateWithSol</strong> for daily prompt teardowns, continuity checks, and realistic AI video tests.</p>
+  </article>
+  <nav class="bottom-nav">
+    <span></span>
+    <a class="nav-card nav-right" href="03-model-shootout.html">Article #03: 720p Model Benchmark &rarr;</a>
+  </nav>
+  <script>
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pre = document.getElementById(btn.dataset.copy);
+        if (!pre) return;
+        navigator.clipboard.writeText(pre.innerText).then(() => {
+          const old = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => (btn.textContent = old), 1400);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

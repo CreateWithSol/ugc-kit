@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article #04 · How to Stitch Two 8-Second AI Clips Into One Continuous Talking-Head Take · @CreateWithSol</title>
+  <style>
+    :root {
+      --accent: #059669;
+      --accent2: #0d9488;
+      --soft: #ecfdf5;
+      --border: #a7f3d0;
+      --ink: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0 18px 64px;
+      background: linear-gradient(160deg, var(--soft) 0%, #ffffff 42%, #f8fafc 100%);
+      color: var(--ink);
+      font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+    .topbar {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 18px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--accent);
+      background: #ffffff;
+      border: 2px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+    .back-link:hover { background: var(--soft); }
+    .status-pill {
+      background: #f59e0b;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .hero {
+      max-width: 860px;
+      margin: 0 auto 28px;
+      background: linear-gradient(125deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 34px 36px;
+      box-shadow: 0 20px 44px -18px rgba(15, 23, 42, 0.35);
+    }
+    .hero-kicker {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(25px, 3.6vw, 38px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero-meta {
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0.92;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .quote-strip {
+      max-width: 860px;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      border-left: 6px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .quote-strip strong { color: var(--accent); }
+    article {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: 0 14px 36px -20px rgba(15, 23, 42, 0.18);
+    }
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 23px;
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.015em;
+    }
+    h3 { margin: 24px 0 8px; font-size: 18px; font-weight: 700; color: var(--ink); }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 18px; padding-left: 0; list-style: none; }
+    li {
+      position: relative;
+      padding: 10px 14px 10px 36px;
+      margin-bottom: 8px;
+      background: var(--soft);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    li::before {
+      content: "→";
+      position: absolute;
+      left: 13px;
+      top: 10px;
+      color: var(--accent);
+      font-weight: 800;
+    }
+    blockquote {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fffbeb;
+      border-left: 5px solid #f59e0b;
+      border-radius: 10px;
+      color: #78350f;
+      font-style: italic;
+    }
+    .owner-note {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fef2f2;
+      border: 2px solid #fda4af;
+      border-radius: 12px;
+      color: #9f1239;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+    hr { border: 0; border-top: 2px solid #f1f5f9; margin: 28px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .code-box {
+      margin: 20px 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    .code-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .copy-btn {
+      appearance: none;
+      border: 0;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+    pre {
+      margin: 0;
+      padding: 18px 20px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #e2e8f0;
+    }
+    a { color: var(--accent); font-weight: 600; }
+    .bottom-nav {
+      max-width: 860px;
+      margin: 24px auto 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nav-card {
+      text-decoration: none;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 12px 18px;
+      border-radius: 14px;
+    }
+    .nav-card:hover { background: var(--soft); }
+    @media (max-width: 680px) {
+      .hero { padding: 24px 20px; }
+      article { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a class="back-link" href="index.html">&larr; All 5 Draft Articles</a>
+    <span class="status-pill">Draft · Not Posted on X</span>
+  </div>
+  <header class="hero">
+    <div class="hero-kicker">X Article Draft #04 · 2 Clips, Find the Cut</div>
+    <h1>How to Stitch Two 8-Second AI Clips Into One Continuous Talking-Head Take</h1>
+    <div class="hero-meta">
+      <span>@CreateWithSol</span>
+      <span>821 words</span>
+      <span>Gate-validated · Zero em-dashes</span>
+    </div>
+  </header>
+  <div class="quote-strip">
+    <strong>Quote-Tweet Flywheel Pairing:</strong> Quote multi-shot AI UGC threads -&gt; drop Article #04 link in first self-reply.
+  </div>
+  <article>
+    <p>Single 8-second AI clips are easy to spot once you know what to look for.</p>
+<p>The moment someone tries to make a 16-second or 24-second UGC ad by generating two separate clips and slapping them next to each other on a timeline, the seam screams fake. The wall color shifts slightly, the creator&#x27;s hair teleports, the audio drops to dead digital silence between cuts, and the first half-second of Clip 2 starts with that stiff robotic inhale freeze.</p>
+<p>You do not need expensive 30-second single-shot renders to fix this.</p>
+<p>You can stitch two cheap 8-second 720p clips into one natural-feeling continuous take if you lock four things before and after generation.</p>
+<p><em>Bookmark this workflow if your multi-clip AI edits still feel stitched together.</em></p>
+<hr />
+<h2>Step 1: Lock the Room Before Generating Clip 1 or Clip 2</h2>
+<p>Never let a video model invent the room twice.</p>
+<ul><li><strong>Generate ONE master starting frame first</strong> (9:16, arm&#x27;s-length front camera, flat daylight, specific lived-in background objects).</li></ul>
+<ul><li><strong>Use that exact frame (or the final clean frame extracted from Clip 1)</strong> as the starting image for Clip 2.</li></ul>
+<p>Extracting the final clean frame of Clip 1 takes one local FFmpeg command:</p>
+<div class="code-box"><div class="code-top"><span>Copy-Paste Block #1</span><button class="copy-btn" data-copy="cb-1">Copy</button></div><pre id="cb-1">ffmpeg -sseof -0.15 -i clip1_720p.mp4 -vframes 1 -q:v 2 clip1_last_frame.jpg</pre></div>
+<p>Inspect <code>clip1_last_frame.jpg</code> before animating Clip 2. If the eyes are mid-blink or the mouth is wide open mid-syllable, step back <code>-0.35</code> seconds until you land on a clean neutral mouth-closed frame with steady eyes.</p>
+<hr />
+<h2>Step 2: Bridge the Action Across the Cut</h2>
+<p>When Clip 1 ends completely static and Clip 2 starts completely static, the viewer&#x27;s brain immediately detects a hard reset.</p>
+<p>Build a <strong>tiny natural motion bridge</strong> into the handoff:</p>
+<ul><li><strong>Clip 1 ending (<code>6.5s to 8.0s</code>):</strong> Creator finishes sentence one, pauses for a natural breath, and lowers their hand slightly or shifts posture by an inch.</li></ul>
+<ul><li><strong>Clip 2 opening (<code>0.0s to 2.0s</code>):</strong> Starts from that exact resting posture (<code>clip1_last_frame.jpg</code>), lifts an eyebrow or leans in slightly, and delivers sentence two.</li></ul>
+<p>Keep the exact same camera line, lighting line, and clothing line verbatim in both prompts so the model never drifts toward warmer or cooler color grading on Clip 2.</p>
+<hr />
+<h2>Step 3: Trim the Robotic Head and Tail Off Every Clip</h2>
+<p>Almost every AI video model has two telltale seams:<br />- The first <code>0.20s to 0.40s</code> (where the still frame &quot;wakes up&quot; into motion).<br />- The final <code>0.25s to 0.40s</code> (where motion slows down or eyes drift).</p>
+<p>Before concatenating Clip 1 and Clip 2, <strong>trim the stiff head and tail</strong> so the cut lands right on a natural vocal breath pause:</p>
+<div class="code-box"><div class="code-top"><span>Copy-Paste Block #2</span><button class="copy-btn" data-copy="cb-2">Copy</button></div><pre id="cb-2">ffmpeg -y -i clip1.mp4 -ss 0.25 -to 7.60 -c:v libx264 -crf 17 -c:a aac clip1_trim.mp4
+ffmpeg -y -i clip2.mp4 -ss 0.25 -to 7.65 -c:v libx264 -crf 17 -c:a aac clip2_trim.mp4</pre></div>
+<p>Then join them cleanly with a tiny <code>0.04s</code> audio crossfade so there is never an audible click or dead-air pop at the splice point.</p>
+<hr />
+<h2>Step 4: Hide the Seam With a Continuous Room-Tone Bed</h2>
+<p>This is the secret editing step almost nobody talks about.</p>
+<p>In a real iPhone recording, the faint background hum of the room (HVAC air, distant street hush, car cabin acoustics) never drops to zero between sentences. In raw stitched AI clips, each clip has a slightly different noise floor, and any gap drops to pure <code>0 dB</code> digital silence.</p>
+<ul><li><strong>Drop one continuous subtle room-tone track</strong> (around <code>-28 dB</code> to <code>-32 dB</code>) running unbroken underneath BOTH Clip 1 and Clip 2.</li></ul>
+<ul><li><strong>Match loudness across both clips</strong> so Clip 2 never jumps 3 dB louder than Clip 1.</li></ul>
+<p>Once the room acoustics stay unbroken across the splice and the cut lands on a real breath, viewers stop hunting for the edit and just listen to the hook.</p>
+<hr />
+<h2>Quick Checklist Before Exporting Your Stitched Take</h2>
+<ul><li>Both clips started from the same room &amp; lighting anchor.</li></ul>
+<ul><li>Last frame extracted cleanly (no mid-blink or open-mouth smear).</li></ul>
+<ul><li><code>0.25s</code> stiff wake-up frames trimmed off the head and tail.</li></ul>
+<ul><li>Continuous subtle room tone laid underneath the entire stitched timeline.</li></ul>
+<ul><li>Final export upscaled locally to <code>1080x1920</code> (<code>Lanczos + CAS sharpening, CRF 17</code>).</li></ul>
+<hr />
+<h2>Grab the Free Interactive Leak Kit</h2>
+<p>Every prompt skeleton, optical swap, and FFmpeg command from this workflow is hosted free with 1-click Copy buttons:</p>
+<ul><li><strong>Free Leak Kit:</strong> <a href="https://createwithsol.github.io/ugc-kit/" target="_blank" rel="noopener noreferrer">https://createwithsol.github.io/ugc-kit/</a></li></ul>
+<p>Want a simple browser dashboard for rapid talking-head clips before stitching? MakeUGC is an easy starting option (affiliate link: I may earn a small commission at no extra cost to you): <a href="https://www.makeugc.ai/?ref=soltx" target="_blank" rel="noopener noreferrer">https://www.makeugc.ai/?ref=soltx</a></p>
+<p>Follow <strong>@CreateWithSol</strong> for practical AI video workflows, editing cheats, and unfiltered prompt tests.</p>
+  </article>
+  <nav class="bottom-nav">
+    <a class="nav-card" href="03-model-shootout.html">&larr; Article #03: 720p Model Benchmark</a>
+    <a class="nav-card nav-right" href="05-hook-cloning.html">Article #05: Viral Hook Cloning &rarr;</a>
+  </nav>
+  <script>
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pre = document.getElementById(btn.dataset.copy);
+        if (!pre) return;
+        navigator.clipboard.writeText(pre.innerText).then(() => {
+          const old = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => (btn.textContent = old), 1400);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

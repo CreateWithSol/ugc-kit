@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article #06 · Why Raw AI Clips Still Feel Robotic After Export (The 60-Second Audio, Pacing &amp; 720p-to-1080p Pass) · @CreateWithSol</title>
+  <style>
+    :root {
+      --accent: #4f46e5;
+      --accent2: #0284c7;
+      --soft: #eef2ff;
+      --border: #c7d2fe;
+      --ink: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0 18px 64px;
+      background: linear-gradient(160deg, var(--soft) 0%, #ffffff 42%, #f8fafc 100%);
+      color: var(--ink);
+      font-family: "Segoe UI", Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+    .topbar {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 18px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--accent);
+      background: #ffffff;
+      border: 2px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+    .back-link:hover { background: var(--soft); }
+    .status-pill {
+      background: #f59e0b;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .hero {
+      max-width: 860px;
+      margin: 0 auto 28px;
+      background: linear-gradient(125deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 34px 36px;
+      box-shadow: 0 20px 44px -18px rgba(15, 23, 42, 0.35);
+    }
+    .hero-kicker {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(25px, 3.6vw, 38px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero-meta {
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0.92;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .quote-strip {
+      max-width: 860px;
+      margin: 0 auto 24px;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      border-left: 6px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .quote-strip strong { color: var(--accent); }
+    article {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 22px;
+      padding: 36px 40px;
+      box-shadow: 0 14px 36px -20px rgba(15, 23, 42, 0.18);
+    }
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 23px;
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.015em;
+    }
+    h3 { margin: 24px 0 8px; font-size: 18px; font-weight: 700; color: var(--ink); }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 18px; padding-left: 0; list-style: none; }
+    li {
+      position: relative;
+      padding: 10px 14px 10px 36px;
+      margin-bottom: 8px;
+      background: var(--soft);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    li::before {
+      content: "→";
+      position: absolute;
+      left: 13px;
+      top: 10px;
+      color: var(--accent);
+      font-weight: 800;
+    }
+    blockquote {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fffbeb;
+      border-left: 5px solid #f59e0b;
+      border-radius: 10px;
+      color: #78350f;
+      font-style: italic;
+    }
+    .owner-note {
+      margin: 18px 0;
+      padding: 16px 20px;
+      background: #fef2f2;
+      border: 2px solid #fda4af;
+      border-radius: 12px;
+      color: #9f1239;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+    hr { border: 0; border-top: 2px solid #f1f5f9; margin: 28px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .code-box {
+      margin: 20px 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    .code-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .copy-btn {
+      appearance: none;
+      border: 0;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+    pre {
+      margin: 0;
+      padding: 18px 20px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #e2e8f0;
+    }
+    a { color: var(--accent); font-weight: 600; }
+    .bottom-nav {
+      max-width: 860px;
+      margin: 24px auto 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nav-card {
+      text-decoration: none;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 13.5px;
+      padding: 12px 18px;
+      border-radius: 14px;
+    }
+    .nav-card:hover { background: var(--soft); }
+    @media (max-width: 680px) {
+      .hero { padding: 24px 20px; }
+      article { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a class="back-link" href="index.html">&larr; All 5 Draft Articles</a>
+    <span class="status-pill">Draft · Not Posted on X</span>
+  </div>
+  <header class="hero">
+    <div class="hero-kicker">X Article Draft #06 · Audio &amp; 1080p Polish</div>
+    <h1>Why Raw AI Clips Still Feel Robotic After Export (The 60-Second Audio, Pacing &amp; 720p-to-1080p Pass)</h1>
+    <div class="hero-meta">
+      <span>@CreateWithSol</span>
+      <span>705 words</span>
+      <span>Gate-validated · Zero em-dashes</span>
+    </div>
+  </header>
+  <div class="quote-strip">
+    <strong>Quote-Tweet Flywheel Pairing:</strong> Quote AI video editing or post-production threads -&gt; drop Article #06 link in first self-reply.
+  </div>
+  <article>
+    <p>You can nail the starting frame, lock the lighting, and get clean lip-sync out of a video model, and the clip will STILL feel subtly artificial the second you post it raw.</p>
+<p>Most creators keep tweaking image prompts when the remaining dead giveaway is not visual at all. It is <strong>audio sterility, flat pacing, and soft 720p compression</strong>.</p>
+<p>Running one repeatable 60-second post-generation pass locally on your computer fixes all three at $0 extra API cost.</p>
+<p><em>Bookmark this finishing pass and run it on every AI clip before you hit Post.</em></p>
+<hr />
+<h2>Problem 1: The &quot;Dead-Air&quot; Digital Silence Tell</h2>
+<p>Real smartphone recordings have a faint, living noise floor: quiet room air, subtle cloth rustle, soft cabin resonance.</p>
+<p>Raw AI clips either sound overly processed (like a synthetic podcast mic) or drop straight to absolute <code>0 dB</code> digital silence whenever the speaker pauses between words. Listeners cannot always explain why it feels uncanny, but their ear catches it instantly.</p>
+<p><strong>The fix:</strong><br />→ Layer one continuous, barely audible <strong>real room-tone bed</strong> (<code>-30 dB</code> to <code>-26 dB</code>) running from <code>0:00</code> to the final frame.<br />→ Lightly roll off ultra-clean synthetic sub-bass below <code>90 Hz</code> (high-pass filter) so the voice sits inside real iPhone microphone acoustics instead of a studio condenser mic.</p>
+<hr />
+<h2>Problem 2: Stiff Start Frames and Dragging Tails</h2>
+<p>Every raw generation has two weak spots:<br />- The first <code>0.25s</code> where the model transitions from static starting frame to motion.<br />- The last <code>0.30s</code> where eye contact relaxes or movement slows down.</p>
+<p>Leaving those half-seconds in kills scroll-stop retention on X, TikTok, and Reels.</p>
+<p><strong>The fix:</strong><br />→ Hard-trim <code>0.25s</code> off the start so the viewer enters <strong>mid-breath or mid-motion</strong> on Frame 1.<br />→ Cut every beat cleanly on natural vocal breath pauses rather than lingering for a full silent second after the last word.</p>
+<hr />
+<h2>Problem 3: Missing Micro-SFX Anchors on Key Beats</h2>
+<p>In high-performing short-form UGC ads and breakdowns, subtle sound cues guide attention without feeling like loud YouTube edits.</p>
+<p>Keep them quiet (<code>-16 dB</code> to <code>-14 dB</code> under the voice) and purposeful:<br />→ <strong>Soft bubble pop:</strong> when a key visual callout or prompt card appears.<br />→ <strong>Clean check chime:</strong> on the visual proof moment.<br />→ <strong>Crisp subtle click:</strong> right when a spoken CTA or end card lands.</p>
+<p>Never stack loud whooshes on every single cut. Three clean, understated cues beat twenty noisy ones.</p>
+<hr />
+<h2>Problem 4: Uploading Raw 720p Straight to Social Compression</h2>
+<p>Generating at <strong>720p</strong> saves half to three-quarters of your video API spend, which lets you test way more hooks per dollar.</p>
+<p>But uploading raw 720p straight to X or Instagram gets hit twice by platform re-compression, turning fine skin texture and background details into mush.</p>
+<p>Run one local FFmpeg upscale pass (<code>Lanczos scaling + Contrast Adaptive Sharpening + high-bitrate CRF 17 H.264</code>) before uploading:</p>
+<div class="code-box"><div class="code-top"><span>Copy-Paste Block #1</span><button class="copy-btn" data-copy="cb-1">Copy</button></div><pre id="cb-1">ffmpeg -y -i raw_720p.mp4 -ss 0.25 -vf &quot;scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int,cas=strength=0.35&quot; -af &quot;highpass=f=90,loudnorm=I=-16:TP=-1.5:LRA=11&quot; -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart final_1080p.mp4</pre></div>
+<p>What that single local command does in one pass:<br />→ Trims the stiff <code>0.25s</code> wake-up head.<br />→ Upscales cleanly to <code>1080x1920</code> with gentle edge sharpening (<code>cas=0.35</code>) that restores natural smartphone crispness without oversharpening skin.<br />→ Shapes vocal acoustics with a <code>90 Hz</code> phone-mic high-pass and normalizes loudness to <code>-16 LUFS</code> so your video never plays too quietly in the feed.</p>
+<hr />
+<h2>Grab All Commands &amp; Prompts in One Free Page</h2>
+<p>Every FFmpeg command, optical prompt swap, and continuity checklist is hosted free with 1-click Copy buttons (zero signup wall):</p>
+<ul><li><strong>Free Leak Kit:</strong> <a href="https://createwithsol.github.io/ugc-kit/" target="_blank" rel="noopener noreferrer">https://createwithsol.github.io/ugc-kit/</a></li></ul>
+<p>If you want an easy browser interface to test talking-head generations fast before running this polish pass, MakeUGC is a solid starting point (affiliate link: I may earn a small commission at no extra cost to you): <a href="https://www.makeugc.ai/?ref=soltx" target="_blank" rel="noopener noreferrer">https://www.makeugc.ai/?ref=soltx</a></p>
+<p>Follow <strong>@CreateWithSol</strong> for daily AI video tests, local post-production tricks, and raw prompt leaks.</p>
+  </article>
+  <nav class="bottom-nav">
+    <a class="nav-card" href="05-hook-cloning.html">&larr; Article #05: Viral Hook Cloning</a>
+    <span></span>
+  </nav>
+  <script>
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pre = document.getElementById(btn.dataset.copy);
+        if (!pre) return;
+        navigator.clipboard.writeText(pre.innerText).then(() => {
+          const old = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => (btn.textContent = old), 1400);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
